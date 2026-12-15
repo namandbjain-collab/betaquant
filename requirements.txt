@@ -5,7 +5,4 @@ numpy
 scipy
 plotly
 requests
-certify
-curl_certifi
-lxml
 matplotlib
