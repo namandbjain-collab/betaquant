@@ -17,7 +17,6 @@ from plotly.subplots import make_subplots
 from scipy import stats # Run statistical tests
 import streamlit as st # Turns python scripts into interactive web applications
 import yfinance as yf  # Fetch financial data
-from google import genai
 
 #Network setup
 os.environ["SSL_CERT_FILE"] = certifi.where()
